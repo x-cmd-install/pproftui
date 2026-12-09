@@ -28,22 +28,22 @@ Total: **2,104** lines of code across **10** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 280 · **Forks**: 5 · **Open issues**: 3 · **Contributors**: 2
+- **Stars**: 279 · **Forks**: 4 · **Open issues**: 3 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 2 · **Open issues**: 1 · **Commits**: 61
+- **Releases**: 0 · **Merged PRs**: 5 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 1 · **Commits**: 61
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 0 | 5 | 1 | 2 | 1 | 61 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 0 | 5 | 0 | 2 | 1 | 61 |
 
 ## Improve this data
 
@@ -54,4 +54,4 @@ Install metadata for pproftui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:08:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:54:42Z._
